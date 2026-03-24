@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">CrickHerosTask</string>
+    <string name="home_title">CrickHeros Task</string>
+    <string name="welcome_to">Welcome to</string>
+    <string name="dashboard_title">Cricket Task Dashboard</string>
+    <string name="modern_scoring">Modern Scoring</string>
+    <string name="modern_scoring_desc">Interactive cricket scoring keypad with live ball tracking and quick options.</string>
+    <string name="social_comments">Social Comments</string>
+    <string name="social_comments_desc">Real-time comment feed with pagination, reactions, and smooth animations.</string>
+    <string name="comments_title">Comments</string>
+    <string name="back">Back</string>
+    <string name="view_previous_comments">View Previous comments</string>
+    <string name="load_more_comments">Load More comments</string>
+</resources>
