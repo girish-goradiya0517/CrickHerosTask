@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">CrickHerosTask</string>
     <string name="home_title">CrickHeros Task</string>
@@ -11,4 +12,49 @@
     <string name="back">Back</string>
     <string name="view_previous_comments">View Previous comments</string>
     <string name="load_more_comments">Load More comments</string>
+
+    <!-- Scoring Screen Strings -->
+    <string name="boi">BOI</string>
+    <string name="sample_score">9/1</string>
+    <string name="sample_overs">(0.5)</string>
+    <string name="require_text">BOI require 14 runs to win</string>
+    <string name="batsman_1">Baiju Pulparambil</string>
+    <string name="batsman_2">Abhishek Desai</string>
+    <string name="batsman_1_score">0(0)</string>
+    <string name="batsman_2_score">5(4)</string>
+    <string name="bowler_name">Deep Tekchandani</string>
+    <string name="bowler_stats">0.5-0-8-1</string>
+    <string name="quick_options">Quick options</string>
+    <string name="share">Share</string>
+    <string name="settings">Settings</string>
+
+    <!-- Quick Options Menu -->
+    <string name="option_dropped_catch">Dropped Catch</string>
+    <string name="option_runs_saved_missed">Runs Saved/\nMissed</string>
+    <string name="option_change_keeper">Change Keeper</string>
+    <string name="option_match_breaks">Match Breaks</string>
+    <string name="option_full_scorecard">Full Scorecard</string>
+    <string name="option_match_settings">Match Settings</string>
+    <string name="option_change_scorer">Change Scorer</string>
+    <string name="option_change_squad">Change Squad</string>
+
+    <!-- Keypad Keys -->
+    <string name="key_0">0</string>
+    <string name="key_1">1</string>
+    <string name="key_2">2</string>
+    <string name="key_3">3</string>
+    <string name="key_4_val">4</string>
+    <string name="key_6_val">6</string>
+    <string name="key_5_7">5, 7</string>
+    <string name="key_undo">UNDO</string>
+    <string name="key_four">FOUR</string>
+    <string name="key_six">SIX</string>
+    <string name="key_out">OUT</string>
+
+    <!-- Ball Types -->
+    <string name="ball_wide">WD</string>
+    <string name="ball_no_ball">NB</string>
+    <string name="ball_leg_bye">LB</string>
+    <string name="ball_bye">BYE</string>
+    <string name="ball_wicket">BWL</string>
 </resources>

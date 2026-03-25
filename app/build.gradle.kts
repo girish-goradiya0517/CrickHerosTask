@@ -44,6 +44,7 @@ android {
     buildFeatures {
         buildConfig = true
         compose = true
+        viewBinding = true
     }
 
     testOptions {
@@ -65,6 +66,8 @@ dependencies {
     implementation(libs.androidx.compose.material.icons.extended)
     implementation(libs.androidx.navigation.compose)
     implementation(libs.androidx.lifecycle.viewmodel.compose)
+    
+    implementation(libs.google.material)
 
     // Networking
     implementation(libs.retrofit)
