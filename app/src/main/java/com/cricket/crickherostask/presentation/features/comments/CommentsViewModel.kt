@@ -33,7 +33,8 @@ class CommentsViewModel(
             }
             is CommentsIntent.LoadPreviousPage -> {
                 if (_state.value.currentPage > 1) {
-                    loadComments(_state.value.currentPage - 1)
+//                    loadComments(_state.value.currentPage - 1)
+                    // because current page data merged with previous page data so we dont need load
                 }
             }
             is CommentsIntent.OnTextChanged -> {
@@ -52,10 +53,11 @@ class CommentsViewModel(
             _state.update { it.copy(isLoading = true, error = null) }
             getCommentsUseCase(page).collect { result ->
                 result.onSuccess { response ->
+                    val currentComments = _state.value.comments
                     _state.update {
                         it.copy(
                             isLoading = false,
-                            comments = response.comments,
+                            comments = currentComments + response.comments,
                             currentPage = response.currentPage,
                             hasNext = response.hasNext,
                             nextPageUrl = response.nextPage,

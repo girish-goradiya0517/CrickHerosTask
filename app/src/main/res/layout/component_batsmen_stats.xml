@@ -4,6 +4,7 @@
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:background="@color/dark_background"
+    android:gravity="center_vertical"
     android:orientation="horizontal">
 
     <include
@@ -15,8 +16,8 @@
 
     <View
         android:layout_width="1dp"
-        android:layout_height="64dp"
-        android:layout_gravity="center_vertical"
+        android:layout_height="match_parent"
+        android:layout_marginVertical="5dp"
         android:background="@color/divider_color" />
 
     <include
